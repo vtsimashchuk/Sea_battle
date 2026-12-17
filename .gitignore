@@ -1,0 +1,33 @@
+# Кэш и байт-код Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+
+# Артефакты сборки (PyInstaller)
+dist/
+build/
+*.spec
+
+# Тесты и покрытие
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE и ОС
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Локальные конфиги, которые не надо выкладывать
+.env
+local_settings.py
